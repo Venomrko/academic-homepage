@@ -53,7 +53,6 @@ export const servicesAndTravel: readonly ServiceTravelEntry[] = [
 		title: "NeurIPS",
 		location: "Sydney, Australia",
 		period: { start: "2026-12-06", end: "2026-12-12", label: "Dec 6–12, 2026" },
-		upcoming: true,
 	},
 	{
 		id: "ijcai-travel-2026",

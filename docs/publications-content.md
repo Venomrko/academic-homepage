@@ -15,8 +15,8 @@ collection with one top-level bookmark for each paper:
 
 | Entry | Conference year | Collection pages | Resource |
 | --- | --- | --- | --- |
-| LSPO | NeurIPS 2026 | 1–42 | https://arxiv.org/abs/2610.20350 |
-| The Geometric Reasoner | ICML 2026 | 43–71 | https://arxiv.org/abs/2601.18832 |
+| LSPO | NeurIPS 2026 | 1–42 | https://neurips.cc/virtual/2026/poster/151765 |
+| The Geometric Reasoner | ICML 2026 | 43–71 | https://proceedings.mlr.press/v306/zhuang26a.html |
 | Adaptive GoGI-Skip | IJCAI 2026, Oral | 72–90 | https://doi.org/10.24963/ijcai.2026/457 |
 | The Ratchet Effect in Silico | CogSci 2026 | 91–98 | https://escholarship.org/uc/item/57b407jm |
 | Factored Internal Verification | ICONIP 2025 | 99–113 | https://doi.org/10.1007/978-981-95-4088-4_18 |
@@ -66,20 +66,18 @@ and is unaffected by this display formatting.
 - The other three abstracts follow the local paper originals. PDF line breaks,
   discretionary hyphens, and missing extraction ligatures are normalized;
   scientific claims and numerical results are retained.
-- The user confirmed that the other five papers are formally public, while
-  NeurIPS and ICML proceedings are not yet public. Those two entries show their
-  accepted conferences and provide arXiv/PDF resources and arXiv-based BibTeX;
-  formal proceedings identifiers are not invented.
-- Published-paper citations use the confirmed proceedings/book title, author
-  names, year, DOI where supplied, and publisher page ranges from Crossref.
+- The Geometric Reasoner uses PMLR's ICML 2026 proceedings record for WEBSITE
+  and BibTeX. LSPO links to the official NeurIPS 2026 poster page and uses its
+  arXiv record for BibTeX. Both retain their arXiv and PDF links.
+- Proceedings citations use the confirmed book title, authors, year, and
+  publisher page ranges and DOI where available.
   ICONIP remains grouped under its 2025 conference year; Crossref also records
   its first online publication in 2025.
 - Only IJCAI and SMC carry an Oral distinction. The demonstration Outstanding
   Paper distinction is removed. Existing venue and distinction colors remain.
 - Four entries have the arXiv and PDF links supplied in the publication materials.
-  LSPO's code URL is printed in its abstract. The five published papers have
-  their DOI or eScholarship page as WEBSITE. Unconfirmed code, websites, and
-  direct PDF destinations are omitted rather than pointing to platform homepages.
+  LSPO's code URL is printed in its abstract. The remaining five papers use
+  their DOI or eScholarship page for WEBSITE.
 
 ## Illustrations and service records
 
@@ -112,9 +110,7 @@ The author supplied their reviewer acceptance dates on 2026-11-10: July 1,
 2026 for Expert Systems with Applications and July 23, 2025 for Knowledge-Based
 Systems. These dates appear alongside Reviewer and determine chronological order.
 
-The author separately confirmed attendance at IJCNN, SMC, ICONIP, ICML, and
-IJCAI, and upcoming attendance at NeurIPS. The six travel entries include
-dates and locations:
+The six conference travel records include dates and locations:
 
 | Conference | Conference dates | Location | Primary source checked 2026-11-09 |
 | --- | --- | --- | --- |
@@ -125,11 +121,9 @@ dates and locations:
 | SMC 2025 | October 5–8, 2025 | Vienna, Austria | https://www.ieeesmc2025.org/ |
 | IJCNN 2024 / WCCI | June 30 – July 5, 2024 | Yokohama, Japan | https://2024.ieeewcci.org/ |
 
-The dates are the official event periods, not personal arrival/departure dates
-or dates on which the reviews were performed. NeurIPS is marked Upcoming and
-uses the Sydney main meeting, consistent with the author's existing Sydney
-conference planning folder; its Atlanta and Paris satellite meetings have
-different dates. No journal reviewer location is inferred from publisher offices.
+The dates are the official event periods. The NeurIPS entry uses the dates of
+the Sydney meeting and no longer carries the Upcoming label. No journal reviewer
+location is inferred from publisher offices.
 
 All ten entries share one chronological list, ordered from newest to oldest.
 Travel records use their event dates; all four reviews use their confirmed
@@ -137,10 +131,9 @@ reviewer acceptance dates. No unconfirmed review dates are invented. Conference
 headings include the venue and year; journal headings show only the journal
 name. Each heading is followed by its Reviewer or Attend label, the relevant
 confirmed date, and the location where supplied. Review counts are not displayed.
-Publication distinctions such as Oral use a #D97757 background to emphasize
-research recognition. Upcoming uses a muted rose #D95778 background beside the
-NeurIPS 2026 heading, retaining the publication venue badge's white text,
-typography, and dimensions. Conference and journal venue badges use #827DBD.
+Publication distinctions such as Oral use a #D97757 background. Future events
+can use the #D95778 Upcoming badge. Conference and journal venue badges use
+#827DBD.
 
 The whole list participates in sidebar height measurement and expansion.
 On tablet/mobile the default maximum is six entries. Hidden entries retain

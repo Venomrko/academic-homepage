@@ -15,7 +15,7 @@ export type Publication = {
 
 // Conference years, order, and Oral distinctions follow the shared CV.
 // Full author names, abstracts, and figures are checked against the paper originals.
-// NeurIPS/ICML proceedings are not yet public; their citations use the available arXiv records.
+// LSPO links to its official NeurIPS poster page and retains its arXiv citation.
 export const publications: Publication[] = [
 	{
 		id: "lspo",
@@ -30,6 +30,7 @@ export const publications: Publication[] = [
 			arxiv: "https://arxiv.org/abs/2610.20350",
 			pdf: "https://arxiv.org/pdf/2610.20350",
 			code: "https://github.com/Venomrko/lspo",
+			website: "https://neurips.cc/virtual/2026/poster/151765",
 		},
 		image: {
 			src: "/images/publications/lspo/preview.webp",
@@ -61,6 +62,7 @@ export const publications: Publication[] = [
 			poster: "/images/publications/geometric-reasoner/poster.pdf",
 			arxiv: "https://arxiv.org/abs/2601.18832",
 			pdf: "https://arxiv.org/pdf/2601.18832",
+			website: "https://proceedings.mlr.press/v306/zhuang26a.html",
 		},
 		image: {
 			src: "/images/publications/geometric-reasoner/preview.webp",
@@ -70,14 +72,16 @@ export const publications: Publication[] = [
 		},
 		abstract:
 			"Scaling test-time compute enhances long chain-of-thought (CoT) reasoning, yet existing approaches face a fundamental trade-off between computational cost and coverage quality: either incurring high training expense or yielding redundant trajectories. We introduce The Geometric Reasoner (TGR), a training-free framework that performs manifold-informed latent foresight search under strict memory bounds. At each chunk boundary, TGR scores candidate latent anchors via a lightweight look-ahead estimate combined with soft geometric regularizers that encourage smooth trajectories and diverse exploration. Chunk-wise KV cache resets keep memory linear in chunk length. On challenging math and code benchmarks, TGR improves robust trajectory coverage, measured by the area under the Pass@k curve (AUC), by up to 13 points on Qwen3-8B, with negligible overhead of about 1.1–1.3 times.",
-		bibtex: `@misc{zhuang2026geometric,
+		bibtex: `@inproceedings{pmlr-v306-zhuang26a,
   title = {The Geometric Reasoner: Manifold-Informed Latent Foresight Search for Long-Context Reasoning},
   author = {Zhuang, Ren and Wang, Ben and Sun, Shuifa},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
   year = {2026},
-  eprint = {2601.18832},
-  archivePrefix = {arXiv},
-  note = {Accepted at ICML 2026},
-  url = {https://arxiv.org/abs/2601.18832}
+  series = {Proceedings of Machine Learning Research},
+  volume = {306},
+  pages = {168138--168166},
+  publisher = {PMLR},
+  url = {https://proceedings.mlr.press/v306/zhuang26a.html}
 }`,
 	},
 	{

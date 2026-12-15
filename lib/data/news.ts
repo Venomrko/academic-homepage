@@ -13,7 +13,7 @@ export const news: readonly NewsUpdate[] = [
 		date: "2026-09-24",
 		type: "Accepted",
 		text: "LSPO has been accepted to NeurIPS 2026.",
-		url: "https://arxiv.org/abs/2610.20350",
+		url: "https://neurips.cc/virtual/2026/poster/151765",
 	},
 	{
 		date: "2026-10-14",
@@ -25,7 +25,7 @@ export const news: readonly NewsUpdate[] = [
 		date: "2026-04-30",
 		type: "Accepted",
 		text: "TGR has been accepted to ICML 2026.",
-		url: "https://arxiv.org/abs/2601.18832",
+		url: "https://proceedings.mlr.press/v306/zhuang26a.html",
 	},
 	{
 		date: "2026-01-25",

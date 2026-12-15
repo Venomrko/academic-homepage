@@ -42,10 +42,10 @@ The four summaries describe research interests and existing work:
 
 ## News dates
 
-The user confirmed on 2026-11-09 that the ICML and NeurIPS papers should retain
-preprint links, while the other five papers are formally public. About news
-therefore distinguishes those two preprints from the five published papers and
-uses the latter papers' proceedings or DOI destinations.
+Acceptance notices link to a proceedings page, a conference paper page, or
+the available preprint. The ICML and NeurIPS notices link to PMLR and the
+official NeurIPS poster page, respectively. Separate preprint notices still
+link to arXiv.
 
 The two preprint dates below are first arXiv submission dates. Publication dates
 follow the publisher's Crossref metadata where available; they are not inferred
