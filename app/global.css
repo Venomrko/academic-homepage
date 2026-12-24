@@ -784,8 +784,8 @@ html > body[data-scroll-locked] { margin-right: 0 !important; --removed-body-scr
 .article-body h2 { font-family: var(--font-serif); font-weight: 450; font-size: 24px; letter-spacing: -.5px; color: var(--research-ink); }
 .article-body h3 { font-family: var(--font-sans); font-size: var(--content-title-size); font-weight: 600; color: var(--research-ink); }
 .article-body p { color: var(--research-ink); }
-.article-body a:not(.travel-map a) { color: var(--accent); text-decoration-thickness: 1px; text-decoration-color: color-mix(in srgb, currentColor 55%, transparent); text-underline-position: under; text-underline-offset: auto; transition: color .18s ease, text-decoration-color .18s ease; }
-.article-body a:not(.travel-map a):hover { opacity: 1; text-decoration-color: currentColor; }
+.article-body a:not(.travel-map a) { color: var(--accent); font-weight: inherit; text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); text-decoration-thickness: auto; text-underline-offset: 3px; text-decoration-skip-ink: auto; transition: color .5s cubic-bezier(.19, 1, .22, 1), text-decoration-color .5s cubic-bezier(.19, 1, .22, 1); }
+.article-body a:not(.travel-map a):hover { color: var(--accent); text-decoration-color: currentColor; opacity: 1; }
 .article-body blockquote { font-family: var(--font-serif); font-size: var(--content-title-size); font-style: italic; }
 .travel-map { width: min(100%, 720px); margin: 32px auto; font-family: var(--font-sans); }
 .travel-map-image { aspect-ratio: 12 / 7; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; background: var(--soft-surface) var(--travel-map-light) center / cover no-repeat; }
@@ -802,7 +802,8 @@ html > body[data-scroll-locked] { margin-right: 0 !important; --removed-body-scr
 .travel-map-sights, .travel-map .travel-map-visited { color: var(--muted); font-weight: 400; }
 .travel-map-visited { margin: 5px 0 0; }
 .travel-map-attribution { display: block; margin-top: 8px; font-size: 10px; color: var(--muted); }
-.travel-map-attribution a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.travel-map-attribution a { color: var(--muted); text-decoration: underline; text-decoration-thickness: 1px; text-decoration-skip-ink: auto; text-underline-offset: .1em; transition: color .18s ease; }
+.travel-map-attribution a:hover { color: var(--accent); }
 .article-end { display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 13px; border-top: 1px solid var(--line); margin-top: 45px; padding-top: 35px; }
 .article-end > p { font-size: var(--body-copy-size); font-family: var(--font-serif); }
 .article-end .text-link { margin-top: 5px; color: var(--muted); }
