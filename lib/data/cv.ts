@@ -1,5 +1,5 @@
 export const cvData = {
-	updated: "November 2026",
+	updated: "December 2026",
 	objective:
 		"Seeking a Ph.D. environment that nurtures independent exploration, rigorous feedback, sustained intellectual exchange, and open-ended inquiry.",
 	researchInterests:
