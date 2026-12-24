@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { ArticleReader } from '@/components/article-reader';
 import { ConceptStamp } from '@/components/concept-stamp';
 import { blog } from '@/lib/source';
@@ -30,10 +30,24 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const page = blog.getPage([slug]);
   if (!page) notFound();
   const MDX = page.data.body;
-  const listUrl = page.data.section === 'life' ? '/blog/life' : '/blog';
+  const isLife = page.data.section === 'life';
+  const listUrl = isLife ? '/blog/life' : '/blog';
+  const sectionPosts = [...blog.getPages()]
+    .filter((post) => post.data.section === page.data.section)
+    .sort((a, b) => isLife
+      ? (a.data.journeyDate ?? a.data.date).localeCompare(b.data.journeyDate ?? b.data.date)
+        || a.data.date.localeCompare(b.data.date)
+        || a.data.title.localeCompare(b.data.title)
+      : (a.data.latestConferenceDate ?? a.data.date).localeCompare(b.data.latestConferenceDate ?? b.data.date)
+        || a.data.date.localeCompare(b.data.date)
+        || a.data.title.localeCompare(b.data.title));
+  const currentIndex = sectionPosts.findIndex((post) => post.slugs[0] === slug);
+  const previousPost = currentIndex > 0 ? sectionPosts[currentIndex - 1] : null;
+  const nextPost = currentIndex >= 0 && currentIndex < sectionPosts.length - 1 ? sectionPosts[currentIndex + 1] : null;
+
   return <main id="main-content" className="site-container inner-page article-page">
     <Link href={listUrl} className="back-link">
-      <ArrowLeft size={15} aria-hidden="true" /> {page.data.section === 'life' ? 'Personal essays' : 'All notes'}
+      <ArrowLeft size={15} aria-hidden="true" /> {isLife ? 'Personal essays' : 'All notes'}
     </Link>
     <header className="article-heading">
       <div className="article-heading-wrapper">
@@ -59,10 +73,38 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         <MDX components={getMDXComponents()} />
       </article>
       <div className="article-end">
-        <span className="brand-orb" />
-        <p>Keep asking good questions.</p>
+        {(previousPost || nextPost) && (
+          <nav className="article-pager" aria-label={isLife ? 'More personal essays' : 'More notes'}>
+            {previousPost ? (
+              <Link href={previousPost.url} className="article-pager-link article-pager-prev">
+                <span className="article-pager-eyebrow">
+                  <ArrowLeft size={13} aria-hidden="true" /> Previous
+                </span>
+                <span className="article-pager-title" lang={previousPost.data.lang}>
+                  {previousPost.data.title}
+                </span>
+                <span className="article-pager-meta">
+                  {isLife ? formatDate(previousPost.data.journeyDate ?? previousPost.data.date) : (previousPost.data.cardLabel ?? previousPost.data.category)}
+                </span>
+              </Link>
+            ) : <span className="article-pager-spacer" aria-hidden="true" />}
+            {nextPost ? (
+              <Link href={nextPost.url} className="article-pager-link article-pager-next">
+                <span className="article-pager-eyebrow">
+                  Next <ArrowRight size={13} aria-hidden="true" />
+                </span>
+                <span className="article-pager-title" lang={nextPost.data.lang}>
+                  {nextPost.data.title}
+                </span>
+                <span className="article-pager-meta">
+                  {isLife ? formatDate(nextPost.data.journeyDate ?? nextPost.data.date) : (nextPost.data.cardLabel ?? nextPost.data.category)}
+                </span>
+              </Link>
+            ) : <span className="article-pager-spacer" aria-hidden="true" />}
+          </nav>
+        )}
         <Link href={listUrl} className="text-link">
-          <ArrowLeft size={15} aria-hidden="true" /> {page.data.section === 'life' ? 'Back to personal essays' : 'Back to the notes'}
+          <ArrowLeft size={15} aria-hidden="true" /> {isLife ? 'Back to personal essays' : 'Back to the notes'}
         </Link>
       </div>
     </ArticleReader>
