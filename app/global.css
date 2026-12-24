@@ -702,6 +702,7 @@ html > body[data-scroll-locked] { margin-right: 0 !important; --removed-body-scr
 .stamp-seoul { --stamp-bg: #cbcadb; --stamp-ink: #141413; --stamp-carrier: #faf9f5; --stamp-accent: #d97757; }
 .stamp-europe { --stamp-bg: #e3dacc; --stamp-ink: #141413; --stamp-carrier: #faf9f5; --stamp-accent: #d97757; }
 .stamp-journal { --stamp-bg: #e8decf; --stamp-ink: #141413; --stamp-carrier: #faf9f5; --stamp-accent: #d97757; }
+.stamp-sydney { --stamp-bg: #b8d3e5; --stamp-ink: #141413; --stamp-carrier: #faf9f5; --stamp-accent: #d97757; }
 
 /* Dark Theme Stamp Palettes */
 .dark .stamp-cognitive { --stamp-bg: #262434; --stamp-ink: #f5f3ec; --stamp-carrier: #1a1824; --stamp-accent: #e08567; }
@@ -716,9 +717,10 @@ html > body[data-scroll-locked] { margin-right: 0 !important; --removed-body-scr
 .dark .stamp-seoul { --stamp-bg: #262434; --stamp-ink: #f5f3ec; --stamp-carrier: #1a1824; --stamp-accent: #e08567; }
 .dark .stamp-europe { --stamp-bg: #2c2721; --stamp-ink: #f5f3ec; --stamp-carrier: #1e1b16; --stamp-accent: #e08567; }
 .dark .stamp-journal { --stamp-bg: #2f2a24; --stamp-ink: #f5f3ec; --stamp-carrier: #1f1b16; --stamp-accent: #e08567; }
+.dark .stamp-sydney { --stamp-bg: #1f2c38; --stamp-ink: #f5f3ec; --stamp-carrier: #151f28; --stamp-accent: #e08567; }
 
 .resource-card:hover .concept-stamp {
-  transform: translateY(-2.5px);
+  transform: none;
   border-color: color-mix(in srgb, var(--research-ink) 35%, var(--line));
   box-shadow: 0 6px 18px rgba(0, 0, 0, .06);
 }

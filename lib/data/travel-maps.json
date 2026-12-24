@@ -70,6 +70,18 @@
       { "name": "Yeongjong Island", "coordinates": [126.51666667, 37.48333333] }
     ]
   },
+  "aunz-2026-four-city-loop": {
+    "title": "Australia & New Zealand · 2026",
+    "venues": [
+      { "name": "ICC Sydney", "city": "Sydney", "coordinates": [151.1990, -33.8734] }
+    ],
+    "places": [
+      { "name": "Sydney", "coordinates": [151.2093, -33.8688], "sights": ["Darling Harbour", "Sydney Opera House", "Bondi Beach", "Manly", "Royal Botanic Garden"] },
+      { "name": "Wellington", "coordinates": [174.7762, -41.2865], "sights": ["Te Papa", "Cuba Street", "Wellington waterfront", "Mount Victoria"] },
+      { "name": "Queenstown", "coordinates": [168.6626, -45.0312], "sights": ["Lake Wakatipu", "Glenorchy", "Arrowtown", "Lake Pukaki", "Aoraki / Mount Cook"] },
+      { "name": "Melbourne", "coordinates": [144.9631, -37.8136], "sights": ["Royal Arcade", "Queen Victoria Market", "State Library", "Carlton Gardens", "Royal Botanic Gardens"] }
+    ]
+  },
   "ijcai-2026-bremen-europe": {
     "title": "Germany & France · 2026",
     "venues": [

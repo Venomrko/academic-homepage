@@ -20,8 +20,9 @@ export function TravelMap({ journey }: { journey: Journey }) {
   const map: MapContent = travelMaps[journey];
   const venues = map.venues ?? [];
   const venueCities = new Set(venues.map((venue) => venue.city));
+  const places = map.places.filter((place) => !venueCities.has(place.name));
   const markedPlaces = [
-    ...map.places.filter((place) => !venueCities.has(place.name)),
+    ...places,
     ...(map.landmarks ?? []),
     ...venues,
   ];

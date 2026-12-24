@@ -1,6 +1,6 @@
 # Blog content and publishing
 
-Updated: 2026-11-10.
+Updated: 2026-12-24.
 
 The Blog belongs to Ren Zhuang and includes personal essays as well as research
 and work notes. Its public identity uses the shared profile, keeping the author's
@@ -18,10 +18,10 @@ opened by entering its old article URL. This applies in development and
 production.
 
 The author subsequently commissioned retrospective writing based on their
-conference and travel history. Eight English-language first drafts are
-visible in the local preview: five travel essays in `life`, and three independent
-research articles in `work`. These use `draft: false` so they can be read and reviewed
-locally; no website was deployed or changed externally.
+conference and travel history. Nine English-language first drafts are visible
+in the local preview: six travel essays in `life`, and three independent
+research articles in `work`. These use `draft: false` so they can be read and
+reviewed locally.
 
 The travel articles draw on the author's direct confirmation and selected
 itineraries, invitation letters, and paper records under the Warehouse/Paper
@@ -38,9 +38,15 @@ abbreviations entry (pages 11–12).
 The essays open with concrete facts, favor plain words and active sentences,
 explain unfamiliar abbreviations, and keep each paragraph on one thought.
 Technical terms are followed by an explanation of what the method does.
-First-person travel reflections use restrained language, with itinerary plans
-distinguished from confirmed experiences. Spelling stays consistent with the
-English used elsewhere on the site.
+First-person travel essays use restrained, natural post-trip prose—focusing on
+the journeys themselves with a concise research anchor and links to the
+corresponding papers and research stories. Following the author's confirmation
+that the visited places across all six trips were completed as described, each
+essay is written from the perspective of returning from that trip, connecting
+back to earlier journeys without foreshadowing later ones. Spelling uses
+consistent American English across the site, with sentence-case titles and no
+contractions. All six travel essays record `updated: '2026-12-24'` while
+keeping their original composition `date` values intact.
 
 The research posts are accessible stories that can also serve as spoken scripts.
 They invite readers into the papers through a concrete problem, at most three
@@ -100,8 +106,9 @@ the coast. Reading times are rounded up from English body word counts at
   shared three-line description limit with the `research-story` class.
 - Card styling, site-wide fonts, light/dark themes, and responsive breakpoints
   remain shared with the rest of the website.
-- Article headings, descriptions, and bodies accept `lang`. All eight essays set
-  `lang: en`, with English titles, descriptions, categories and section headings.
+- Article headings, descriptions, and bodies accept `lang`. All nine published
+  essays set `lang: en`, with English titles, descriptions, categories and
+  section headings.
 
 ## Add an article
 

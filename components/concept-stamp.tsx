@@ -10,6 +10,7 @@ import { StampVienna } from './stamps/vienna';
 import { StampSeoul } from './stamps/seoul';
 import { StampEurope } from './stamps/europe';
 import { StampJournal } from './stamps/journal';
+import { StampSydney } from './stamps/sydney';
 
 import type { SVGProps } from 'react';
 
@@ -25,7 +26,8 @@ export type ConceptStampVariant =
   | 'vienna'
   | 'seoul'
   | 'europe'
-  | 'journal';
+  | 'journal'
+  | 'sydney';
 
 export function getStampVariantForSlug(slug?: string): ConceptStampVariant {
   if (!slug) return 'lattice';
@@ -35,6 +37,7 @@ export function getStampVariantForSlug(slug?: string): ConceptStampVariant {
   if (slug.includes('vienna') || slug.includes('hallstatt')) return 'vienna';
   if (slug.includes('seoul')) return 'seoul';
   if (slug.includes('bremen') || slug.includes('paris') || slug.includes('berlin')) return 'europe';
+  if (slug.includes('australia-new-zealand') || slug.includes('aunz')) return 'sydney';
   if (slug.includes('working-notes') || slug.includes('small-things')) return 'journal';
 
   // Academic research notes
@@ -103,6 +106,7 @@ export function ConceptStamp({
         {resolvedVariant === 'seoul' && <StampSeoul />}
         {resolvedVariant === 'europe' && <StampEurope />}
         {resolvedVariant === 'journal' && <StampJournal />}
+        {resolvedVariant === 'sydney' && <StampSydney />}
       </svg>
     </div>
   );

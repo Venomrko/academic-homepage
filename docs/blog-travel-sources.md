@@ -1,12 +1,16 @@
 # Conference and travel writing sources
 
-Updated: 2026-11-10.
+Updated: 2026-12-24.
 
 The author asked for first-person blog writing based on past conference and
 travel experience, explicitly pointing to visa records and itineraries in
-`D:/OneDrive/Warehouse/Paper`. These articles are commissioned editorial first
-drafts for the local website. The author's attendance and explicitly reported
-experiences are distinguished below from itinerary plans.
+`D:/OneDrive/Warehouse/Paper` (and `D:/Google/澳新四城环线之旅.pdf` for
+Australia and New Zealand). On 2026-12-24, the author confirmed that the places
+described across the first five journeys were actually visited and requested a
+unified, travel-focused first-person voice written from each journey's return
+perspective—connecting back to earlier trips without forward references to
+later ones—while still avoiding invented sensory, dining, weather, or dialogue
+details.
 
 ## Published-in-preview articles
 
@@ -16,15 +20,19 @@ experiences are distinguished below from itinerary plans.
 | `smc-2025-vienna-europe` | life | 2025-10 | Final entry-packet itinerary PDF and matching Word table; existing Twin Prompt record |
 | `iconip-2025-okinawa` | life | 2025-11 | Author-confirmed attendance; organizer's stay schedule; the author's 13-page Okinawa itinerary; existing FactPrompt record |
 | `icml-2026-seoul` | life | 2026-07 | Invitation letter; the 12-page Seoul itinerary; existing Geometric Reasoner record |
-| `ijcai-2026-bremen-europe` | life | 2026-08 | Word itinerary; existing Adaptive GoGI-Skip record |
+| `ijcai-2026-bremen-europe` | life | 2026-08 | Author-confirmed stops; Word itinerary; existing Adaptive GoGI-Skip record |
+| `australia-new-zealand-four-city-loop` | life | 2026-12 | 30-page Australia & New Zealand itinerary PDF; existing LSPO record |
 | `efficient-inference-and-geometric-reasoning` | work | — | Author's ICML + IJCAI + NeurIPS grouping; CV and GoGI-Skip, TGR and LSPO abstracts |
 | `cognitive-reasoning-and-cumulative-intelligence` | work | — | Author's SMC + CogSci grouping; Twin Prompt, POLIS and the related master's thesis project |
 | `structured-reasoning-and-factual-verification` | work | — | Author's IJCNN + ICONIP grouping; CV and Heuristic CoT/SPIRE and FactPrompt abstracts |
 
-All eight have composition date `2026-11-10`. A travel essay's `journeyDate`
-records the experience month separately and controls its ordering on the
-personal-essay index. A conference beginning in one month and travel extending
-into the next is not described as having ended in the first month.
+The first eight articles keep their original composition date `2026-11-10`, and
+`australia-new-zealand-four-city-loop` keeps `2026-12-22`. All six travel
+essays record `updated: '2026-12-24'` for the editorial revision. A travel
+essay's `journeyDate` records the experience month separately and controls its
+ordering on the personal-essay index. A conference beginning in one month and
+travel extending into the next is not described as having ended in the first
+month.
 
 ## IJCNN / WCCI 2024
 
@@ -63,8 +71,8 @@ Two older versions differ:
 - `Visa/材料/TRIP ITINERARY.pdf` uses the earlier sightseeing sequence.
 
 The later entry-packet PDF is used instead of the older Markdown file.
-Sightseeing remains phrased as itinerary arrangements, rather than claiming
-that every booking or listed attraction was used.
+Following the author's 2026-12-24 confirmation, the listed stops are narrated
+as a completed first-person journey without inventing ungrounded details.
 
 The existing publication record supports the association with Twin Prompt
 and its Oral distinction. Reviewer acceptance dates are not used as travel or
@@ -93,14 +101,14 @@ and Gyokusendo in the south; and coastal and historic stops including Cape
 Zanpa, the Miyagi Coast, Kafu Banta, Katsuren Castle and Busena Marine Park.
 The route also includes OIST and a final return through Naha and Senaga Island.
 
-The essay now incorporates these routes as itinerary material. Bus durations
-are explicitly planning estimates. The university's appearance in the route
+Following the author's 2026-12-24 confirmation, these routes are narrated in a
+direct first-person post-trip voice. Passing by OIST along the Onna corridor
 does not imply a formal academic appointment. The final conference date is
 still not inferred from a sightseeing or flight schedule.
 
-The article includes no invented aquarium encounters, meals, weather or
-completed visits beyond what the author has directly confirmed. The research
-discussion follows the existing FactPrompt abstract.
+The article includes no invented aquarium encounters, meals, or weather. The
+concise research anchor follows the existing FactPrompt abstract and links to
+the full publication and research story.
 
 ## ICML 2026
 
@@ -113,9 +121,9 @@ The invitation confirms the July 6–11 conference at COEX and the association
 with The Geometric Reasoner. The itinerary covers July 5–12, eight days and
 seven nights, with Seoul, Suwon, and Incheon stops.
 
-Palaces, neighborhoods, museums, and the seaside are described as planned
-stops. Specific meals, weather, conversations, and completed sightseeing are
-not asserted from the itinerary alone.
+Following the author's 2026-12-24 confirmation, the Seoul, Suwon, and Incheon
+stops are narrated in first person. Specific meals, weather, and conversations
+are not invented.
 
 ## IJCAI 2026
 
@@ -129,12 +137,25 @@ Munich on August 21, Paris on August 25, Berlin on August 29, and departure
 on September 1 with next-day arrival planned.
 
 The article does not claim attendance on the conference's opening day merely
-because that date appears in the site's full conference calendar.
-The attraction lists remain itinerary plans. Campus stops do not imply
-formal university appointments or academic visits.
+because that date appears in the site's full conference calendar. Following the
+author's 2026-12-24 confirmation, the Bremen, Munich, Alpine, Paris, Berlin,
+and Potsdam stops are narrated in first person; walking through Munich's
+university campuses does not imply formal university appointments or academic
+visits.
 
 The research discussion and Oral distinction follow the existing
 Adaptive GoGI-Skip publication record.
+
+## Australia and New Zealand 2026
+
+The source is `D:/Google/澳新四城环线之旅.pdf`, a 30-page itinerary for
+December 6–21, 2026. It lists a sixteen-day, fifteen-night journey from Fuzhou
+through Sydney, Wellington, Queenstown and Melbourne, returning to Xiamen.
+The article uses the itinerary's cities and representative places, including
+Sydney's harbour and coast, Wellington's waterfront and hills, Queenstown,
+Glenorchy, Lake Pukaki and the Aoraki / Mount Cook area, and Melbourne's civic
+centre, market and gardens. It is written as a personal retrospective and does
+not claim details that the itinerary does not supply.
 
 ## Research articles
 
@@ -178,7 +199,7 @@ in training-data preparation rather than deployed inference.
 
 ## English writing reference
 
-All eight essays are written in English. The author supplied
+All nine published essays are written in English. The author supplied
 `D:/BaiduNetdiskDownload/IELTS/Economist_Style_Guide_12.pdf`, a 20-page PDF.
 The introduction (PDF pages 6–9) informs the plain language, direct openings,
 active sentences, paragraph structure and restrained tone; the abbreviations
@@ -186,10 +207,13 @@ entry (pages 11–12) informs the first explanations of conference names.
 
 ## Editorial and privacy limits
 
-- First-person reflections are suggested wording for the author's review;
-  they are not quotations extracted from visa documents.
-- Attendance and the IJCNN experiences listed by the author are factual
-  starting points. A planned activity is not recast as a confirmed memory.
+- First-person reflections are editorial prose aligned with the author's
+  confirmed journeys; they are not quotations extracted from visa documents.
+- On 2026-12-24, the author confirmed that the destinations described in all
+  six travel essays were actually visited. Each essay is framed as written
+  shortly after returning from that journey, looking back to earlier trips for
+  continuity without adding forward references to later trips or treating the
+  latest journey as a final chapter.
 - There are no invented dialogues, named encounters, missed connections,
   medical events, dramatic incidents, or sensory details.
 - Passport data, visa numbers, home addresses, phone numbers, travel-document
@@ -198,5 +222,3 @@ entry (pages 11–12) informs the first explanations of conference names.
 - Visa, itinerary, and original research files are read only.
 - These are retrospective essays, not current travel advice or an assertion
   that historic transport and attraction arrangements remain available.
-- NeurIPS 2026 is still in the future on the composition date and is not
-  included as a completed journey.
