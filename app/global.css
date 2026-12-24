@@ -784,7 +784,8 @@ html > body[data-scroll-locked] { margin-right: 0 !important; --removed-body-scr
 .article-body h2 { font-family: var(--font-serif); font-weight: 450; font-size: 24px; letter-spacing: -.5px; color: var(--research-ink); }
 .article-body h3 { font-family: var(--font-sans); font-size: var(--content-title-size); font-weight: 600; color: var(--research-ink); }
 .article-body p { color: var(--research-ink); }
-.article-body a { color: var(--accent); }
+.article-body a:not(.travel-map a) { color: var(--accent); text-decoration-thickness: 1px; text-decoration-color: color-mix(in srgb, currentColor 55%, transparent); text-underline-position: under; text-underline-offset: auto; transition: color .18s ease, text-decoration-color .18s ease; }
+.article-body a:not(.travel-map a):hover { opacity: 1; text-decoration-color: currentColor; }
 .article-body blockquote { font-family: var(--font-serif); font-size: var(--content-title-size); font-style: italic; }
 .travel-map { width: min(100%, 720px); margin: 32px auto; font-family: var(--font-sans); }
 .travel-map-image { aspect-ratio: 12 / 7; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; background: var(--soft-surface) var(--travel-map-light) center / cover no-repeat; }
