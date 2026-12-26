@@ -1,7 +1,7 @@
 import localFont from 'next/font/local';
 import { RootProvider } from 'fumadocs-ui/provider/next';
 import './global.css';
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
 import { profile } from '@/lib/data/profile';
 import { siteDescription, siteTitle, siteUrl } from '@/lib/site-metadata';
@@ -19,6 +19,10 @@ const anthropicSerif = localFont({
   display: 'swap',
   weight: '300 800',
 });
+
+export const viewport: Viewport = {
+  colorScheme: 'light dark',
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
