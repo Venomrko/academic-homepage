@@ -120,7 +120,7 @@ html > body[data-scroll-locked] { margin-right: 0 !important; --removed-body-scr
 #nd-nav nav > div { width: min(var(--landing-width), calc(100% - 96px)); max-width: var(--landing-width); padding-inline: 0; }
 #nd-nav a[data-active], #nd-nav a[data-active]:link, #nd-nav a[data-active]:visited { position: relative; font-size: 16px; font-weight: 600; color: var(--nav-ink); transition: color .2s, background-color .2s; }
 #nd-nav a[data-active="true"] { font-weight: 700; }
-#nd-nav a[data-active]::after { content: ''; position: absolute; bottom: 3px; left: 8px; right: 8px; height: 2.5px; border-radius: 2px; background: var(--accent); opacity: 0; transform: scaleX(.35); transform-origin: center; transition: opacity .2s, transform .25s; }
+#nd-nav a[data-active]::after { content: ''; position: absolute; bottom: 3px; left: 8px; right: 8px; height: 2px; border-radius: 2px; background: var(--accent); opacity: 0; transform: scaleX(.35); transform-origin: center; will-change: transform, opacity; transition: opacity .2s, transform .25s; }
 #nd-nav a[data-active="true"]::after { height: 3px; }
 #nd-nav a[data-active]:hover { color: var(--nav-ink); }
 #nd-nav a[data-active]:is(:hover, :focus-visible, [data-active='true'])::after { opacity: 1; transform: scaleX(1); }
