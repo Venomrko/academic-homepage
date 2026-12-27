@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState, type CSSProperties, type RefObject } from 'react';
+import { useEffect, useMemo, useRef, useState, type CSSProperties, type RefObject } from 'react';
 import { ArrowDown, ArrowUp } from 'lucide-react';
 import { servicesAndTravel, type ServiceTravelEntry } from '@/lib/data/services';
 
@@ -24,13 +24,16 @@ export function ServicesTravel({
   const [layout, setLayout] = useState<ListLayout | null>(null);
   const [streamSequence, setStreamSequence] = useState(0);
   const [streamFrom, setStreamFrom] = useState<number | null>(null);
-  const orderedItems = [...items].sort((a, b) => {
-    // Confirmed reviewer acceptance dates and conference dates share the
-    // timeline; year-only reviews follow dated records in the same year.
-    const left = a.reviewAccepted?.date ?? a.period?.start ?? a.year;
-    const right = b.reviewAccepted?.date ?? b.period?.start ?? b.year;
-    return left === right ? 0 : left > right ? -1 : 1;
-  });
+  const orderedItems = useMemo(
+    () => items.toSorted((a, b) => {
+      // Confirmed reviewer acceptance dates and conference dates share the
+      // timeline; year-only reviews follow dated records in the same year.
+      const left = a.reviewAccepted?.date ?? a.period?.start ?? a.year;
+      const right = b.reviewAccepted?.date ?? b.period?.start ?? b.year;
+      return left === right ? 0 : left > right ? -1 : 1;
+    }),
+    [items],
+  );
 
   useEffect(() => {
     const content = contentRef.current;

@@ -14,7 +14,7 @@ function sortDateValue(value: string) {
   return value;
 }
 
-const updates = [...news].sort((a, b) => sortDateValue(b.date).localeCompare(sortDateValue(a.date)));
+const updates = news.toSorted((a, b) => sortDateValue(b.date).localeCompare(sortDateValue(a.date)));
 
 export function NewsUpdates() {
   const [query, setQuery] = useState('');

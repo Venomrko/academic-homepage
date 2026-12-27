@@ -27,10 +27,12 @@ function PublicationEntry({
   paper,
   isVisible,
   isLastVisible,
+  prioritizeImage = false,
 }: {
   paper: Publication;
   isVisible: boolean;
   isLastVisible: boolean;
+  prioritizeImage?: boolean;
 }) {
   const [abstractOpen, setAbstractOpen] = useState(false);
   const [citationOpen, setCitationOpen] = useState(false);
@@ -128,6 +130,8 @@ function PublicationEntry({
               width={paper.image.width}
               height={paper.image.height}
               sizes="(max-width: 767px) 260px, (max-width: 1200px) 240px, 260px"
+              loading={prioritizeImage ? 'eager' : undefined}
+              fetchPriority={prioritizeImage ? 'high' : undefined}
             />
           </figure>
         )}
@@ -184,6 +188,12 @@ export function PublicationList({
 }) {
   const years = [...new Set(entries.map((paper) => paper.year))].sort((a, b) => b - a);
   const activeIds = visibleIds ?? new Set(entries.map((paper) => paper.id));
+  const priorityImageIds = new Set(
+    years
+      .flatMap((year) => entries.filter((paper) => paper.year === year && paper.image))
+      .slice(0, 2)
+      .map((paper) => paper.id),
+  );
 
   return (
     <div className="publication-years">
@@ -201,6 +211,7 @@ export function PublicationList({
                 paper={paper}
                 isVisible={activeIds.has(paper.id)}
                 isLastVisible={paper.id === lastVisibleId}
+                prioritizeImage={priorityImageIds.has(paper.id)}
               />)}
             </div>
           </section>

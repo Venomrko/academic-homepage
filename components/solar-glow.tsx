@@ -32,10 +32,18 @@ export function SolarGlow() {
     updateMotion();
     preference.addEventListener('change', updateMotion);
 
-    const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting));
+    let inViewport = true;
+    const updateVisibility = () => setVisible(inViewport && document.visibilityState === 'visible');
+    const observer = new IntersectionObserver(([entry]) => {
+      inViewport = entry.isIntersecting;
+      updateVisibility();
+    });
     if (glow.current) observer.observe(glow.current);
+    updateVisibility();
+    document.addEventListener('visibilitychange', updateVisibility);
     return () => {
       preference.removeEventListener('change', updateMotion);
+      document.removeEventListener('visibilitychange', updateVisibility);
       observer.disconnect();
     };
   }, []);

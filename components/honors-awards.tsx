@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import type { CSSProperties } from 'react';
 import { ArrowDown, ArrowUp } from 'lucide-react';
 import type { Honor } from '@/lib/data/honors';
@@ -13,8 +13,11 @@ export function HonorsAwards({ items }: { items: readonly Honor[] }) {
   const expansionStep = steps.honors;
   const [streamFrom, setStreamFrom] = useState<number | null>(null);
   const [streamSequence, setStreamSequence] = useState(0);
-  const ordered = [...items].sort((a, b) =>
-    (Number.parseInt(b.year, 10) || 0) - (Number.parseInt(a.year, 10) || 0),
+  const ordered = useMemo(
+    () => items.toSorted((a, b) =>
+      (Number.parseInt(b.year, 10) || 0) - (Number.parseInt(a.year, 10) || 0),
+    ),
+    [items],
   );
   const visibleCount = initialCount + expansionStep * pageSize;
   const stageHeight = stageHeights[Math.min(expansionStep, stageHeights.length - 1)];
