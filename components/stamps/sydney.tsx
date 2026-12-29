@@ -1,9 +1,9 @@
 export function StampSydney() {
   return (
     <g stroke="var(--stamp-ink)" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round">
-      {/* A low sunrise behind three rounded shells */}
-      <path d="M21 43 A7 7 0 0 1 35 43 Z" fill="var(--stamp-accent)" stroke="var(--stamp-ink)" strokeWidth="1.4" />
-      <path d="M19 43 H37 M28 32 V29 M20.5 36 L18.5 34 M35.5 36 L37.5 34" fill="none" strokeWidth="1.4" />
+      {/* A sunrise set clearly above the left shell */}
+      <path d="M21 34 A6.5 6.5 0 0 1 34 34 Z" fill="var(--stamp-accent)" stroke="var(--stamp-ink)" strokeWidth="1.4" />
+      <path d="M19 34 H36 M27.5 23.5 V20.5 M20.5 27 L18.5 25 M34.5 27 L36.5 25" fill="none" strokeWidth="1.4" />
 
       {/* Broad shell roofs with curved ribs, set on one shared platform */}
       <path d="M23 70 C23 56 30 43 43 36 C40 48 38 59 38 70" fill="none" strokeWidth="2.8" />

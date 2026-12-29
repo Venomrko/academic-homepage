@@ -1,15 +1,6 @@
 export function StampSeoul() {
   return (
     <g stroke="var(--stamp-ink)" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
-      {/* Mountain ridge backdrop (Bukhansan silhouette) */}
-      <path
-        d="M20 54 C32 46 44 48 52 44 C62 40 70 48 80 52"
-        fill="none"
-        strokeWidth="1.6"
-        strokeDasharray="3 3"
-        opacity="0.55"
-      />
-
       {/* Evening terracotta sun disc above the palace */}
       <circle cx="50" cy="27" r="6.5" fill="var(--stamp-accent)" />
       <circle cx="50" cy="27" r="6.5" fill="none" stroke="var(--stamp-ink)" strokeWidth="1.5" />

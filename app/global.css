@@ -491,10 +491,12 @@ html > body[data-scroll-locked] { margin-right: 0 !important; --removed-body-scr
 .resource-card-featured .resource-card-copy h2 { font-size: 36px; line-height: 1.08; letter-spacing: -.65px; }
 .resource-card-head-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; width: 100%; }
 .resource-card-head-row h2 { flex: 1 1 auto; min-width: 0; margin: 0; }
-.resource-card-head-row .resource-card-art-header { flex: 0 0 auto; margin-top: 2px; }
+.resource-card-head-row .resource-card-art-header { flex: 0 0 auto; margin-top: 2px; overflow: visible; }
 .resource-card-description { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; font-family: var(--font-sans); font-size: 15px; line-height: 1.6; color: var(--muted); margin-top: 12px; }
 .research-story .resource-card-description,
 .life-story .resource-card-description { display: block; -webkit-line-clamp: unset; overflow: visible; margin-top: 14px; }
+.life-story .resource-card-head-row .resource-card-art-header { margin-top: -10px; }
+.life-story .resource-card-description { margin-top: 12px; }
 .resource-card-footer { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; margin-top: auto; padding-top: 30px; }
 .resource-card-footer-meta { min-width: 0; font-family: var(--font-sans); font-size: 12px; line-height: 1.5; overflow-wrap: anywhere; }
 .resource-card-reading-time { display: block; color: var(--quiet); margin-top: 5px; }
@@ -706,6 +708,22 @@ html > body[data-scroll-locked] { margin-right: 0 !important; --removed-body-scr
 .concept-stamp.stamp-size-sm { width: 56px; height: 56px; border-radius: 10px; }
 .concept-stamp.stamp-size-md { width: 76px; height: 76px; border-radius: 12px; }
 .concept-stamp.stamp-size-lg { width: 96px; height: 96px; border-radius: 14px; }
+.concept-stamp.stamp-shape-postage {
+  --stamp-paper: #faf8f2;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  box-shadow: none;
+  filter: drop-shadow(0 1px 2px rgba(20, 20, 19, .1)) drop-shadow(0 0.5px 1px rgba(20, 20, 19, .06));
+  transition: transform .25s ease, filter .25s ease;
+}
+.dark .concept-stamp.stamp-shape-postage {
+  --stamp-paper: #2a2926;
+  filter: drop-shadow(0 2px 5px rgba(0, 0, 0, .36));
+}
+.concept-stamp.stamp-shape-postage.stamp-size-sm { width: 52px; height: 65px; border-radius: 0; }
+.concept-stamp.stamp-shape-postage.stamp-size-md { width: 68px; height: 85px; border-radius: 0; }
+.concept-stamp.stamp-shape-postage.stamp-size-lg { width: 92px; height: 115px; border-radius: 0; }
 
 /* Light Theme Stamp Palettes (Anthropic verified tokens) */
 .stamp-cognitive { --stamp-bg: #cbcadb; --stamp-ink: #141413; --stamp-carrier: #faf9f5; --stamp-accent: #d97757; }
@@ -729,18 +747,26 @@ html > body[data-scroll-locked] { margin-right: 0 !important; --removed-body-scr
 .dark .stamp-surprise { --stamp-bg: #322325; --stamp-ink: #f5f3ec; --stamp-carrier: #221719; --stamp-accent: #e08567; }
 .dark .stamp-empirical { --stamp-bg: #2c2721; --stamp-ink: #f5f3ec; --stamp-carrier: #1e1b16; --stamp-accent: #e08567; }
 .dark .stamp-lattice { --stamp-bg: #2c2721; --stamp-ink: #f5f3ec; --stamp-carrier: #1e1b16; --stamp-accent: #e08567; }
-.dark .stamp-fuji { --stamp-bg: #1f2c38; --stamp-ink: #f5f3ec; --stamp-carrier: #151f28; --stamp-accent: #e08567; }
-.dark .stamp-okinawa { --stamp-bg: #222e29; --stamp-ink: #f5f3ec; --stamp-carrier: #17201c; --stamp-accent: #e08567; }
-.dark .stamp-vienna { --stamp-bg: #2c2721; --stamp-ink: #f5f3ec; --stamp-carrier: #1e1b16; --stamp-accent: #e08567; }
-.dark .stamp-seoul { --stamp-bg: #262434; --stamp-ink: #f5f3ec; --stamp-carrier: #1a1824; --stamp-accent: #e08567; }
-.dark .stamp-europe { --stamp-bg: #2c2721; --stamp-ink: #f5f3ec; --stamp-carrier: #1e1b16; --stamp-accent: #e08567; }
-.dark .stamp-journal { --stamp-bg: #2f2a24; --stamp-ink: #f5f3ec; --stamp-carrier: #1f1b16; --stamp-accent: #e08567; }
-.dark .stamp-sydney { --stamp-bg: #1f2c38; --stamp-ink: #f5f3ec; --stamp-carrier: #151f28; --stamp-accent: #e08567; }
+.dark .stamp-fuji { --stamp-bg: #1f2c38; --stamp-plate: #1e2b36; --stamp-ink: #f5f3ec; --stamp-carrier: #151f28; --stamp-accent: #e08567; }
+.dark .stamp-okinawa { --stamp-bg: #222e29; --stamp-plate: #1e2c26; --stamp-ink: #f5f3ec; --stamp-carrier: #17201c; --stamp-accent: #e08567; }
+.dark .stamp-vienna { --stamp-bg: #2c2721; --stamp-plate: #231f1a; --stamp-ink: #f5f3ec; --stamp-carrier: #1e1b16; --stamp-accent: #e08567; }
+.dark .stamp-seoul { --stamp-bg: #262434; --stamp-plate: #232030; --stamp-ink: #f5f3ec; --stamp-carrier: #1a1824; --stamp-accent: #e08567; }
+.dark .stamp-europe { --stamp-bg: #2c2721; --stamp-plate: #231f1a; --stamp-ink: #f5f3ec; --stamp-carrier: #1e1b16; --stamp-accent: #e08567; }
+.dark .stamp-journal { --stamp-bg: #2f2a24; --stamp-plate: #24201b; --stamp-ink: #f5f3ec; --stamp-carrier: #1f1b16; --stamp-accent: #e08567; }
+.dark .stamp-sydney { --stamp-bg: #1f2c38; --stamp-plate: #1e2b36; --stamp-ink: #f5f3ec; --stamp-carrier: #151f28; --stamp-accent: #e08567; }
 
 .resource-card:hover .concept-stamp {
   transform: none;
   border-color: color-mix(in srgb, var(--research-ink) 35%, var(--line));
   box-shadow: 0 6px 18px rgba(0, 0, 0, .06);
+}
+.resource-card:hover .concept-stamp.stamp-shape-postage {
+  border-color: transparent;
+  box-shadow: none;
+  filter: drop-shadow(0 3px 6px rgba(20, 20, 19, .11)) drop-shadow(0 1px 1.5px rgba(20, 20, 19, .06));
+}
+.dark .resource-card:hover .concept-stamp.stamp-shape-postage {
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, .55)) drop-shadow(0 1px 2px rgba(0, 0, 0, .35));
 }
 
 .blog-empty { display: flex; flex-direction: column; justify-content: center; min-width: 0; min-height: 280px; padding: 32px; border: 1px solid var(--line); border-radius: 16px; background: var(--resource-card-surface); }
@@ -922,6 +948,7 @@ html > body[data-scroll-locked] { margin-right: 0 !important; --removed-body-scr
   .resource-card-head-row .resource-card-art-header { min-height: 0; padding: 0; }
   .article-heading-wrapper { gap: 16px; }
   .article-heading-stamp .concept-stamp.stamp-size-lg { width: 64px; height: 64px; border-radius: 12px; }
+  .article-heading-stamp .concept-stamp.stamp-shape-postage.stamp-size-lg { width: 60px; height: 75px; border-radius: 0; }
 }
 
 @media (max-width: 767px) {

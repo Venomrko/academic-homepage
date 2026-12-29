@@ -21,9 +21,12 @@ export function StampOkinawa() {
         strokeWidth="2"
       />
 
-      {/* Coastal horizon baseline */}
-      <line x1="20" y1="79" x2="80" y2="79" strokeWidth="2" />
-      <line x1="30" y1="83" x2="70" y2="83" strokeWidth="1.5" opacity="0.6" />
+      {/* Rolling coastal swell beneath the wave */}
+      <path
+        d="M20 79 Q35 76.2 50 79 T80 79"
+        fill="none"
+        strokeWidth="2"
+      />
     </g>
   );
 }

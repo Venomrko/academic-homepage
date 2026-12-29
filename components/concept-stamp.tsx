@@ -49,19 +49,95 @@ export function getStampVariantForSlug(slug?: string): ConceptStampVariant {
   return 'lattice';
 }
 
+export type ConceptStampShape = 'card' | 'postage';
+
+function buildPostageStampPath() {
+  const x0 = 2;
+  const y0 = 2;
+  const x1 = 86;
+  const y1 = 108;
+  const r = 3.2;
+  const xs = [11, 22, 33, 44, 55, 66, 77];
+  const ys = [11, 22, 33, 44, 55, 66, 77, 88, 99];
+  const parts: string[] = [`M ${x0} ${y0}`];
+
+  for (const cx of xs) {
+    parts.push(`L ${cx - r} ${y0}`, `A ${r} ${r} 0 0 0 ${cx + r} ${y0}`);
+  }
+  parts.push(`L ${x1} ${y0}`);
+  for (const cy of ys) {
+    parts.push(`L ${x1} ${cy - r}`, `A ${r} ${r} 0 0 0 ${x1} ${cy + r}`);
+  }
+  parts.push(`L ${x1} ${y1}`);
+  for (const cx of xs.toReversed()) {
+    parts.push(`L ${cx + r} ${y1}`, `A ${r} ${r} 0 0 0 ${cx - r} ${y1}`);
+  }
+  parts.push(`L ${x0} ${y1}`);
+  for (const cy of ys.toReversed()) {
+    parts.push(`L ${x0} ${cy + r}`, `A ${r} ${r} 0 0 0 ${x0} ${cy - r}`);
+  }
+  parts.push('Z');
+  return parts.join(' ');
+}
+
+const POSTAGE_STAMP_PATH = buildPostageStampPath();
+
+function renderMotif(variant: ConceptStampVariant) {
+  switch (variant) {
+    case 'cognitive': return <StampCognitive />;
+    case 'inference': return <StampInference />;
+    case 'verification': return <StampVerification />;
+    case 'surprise': return <StampSurprise />;
+    case 'empirical': return <StampEmpirical />;
+    case 'lattice': return <StampLattice />;
+    case 'fuji': return <StampFuji />;
+    case 'okinawa': return <StampOkinawa />;
+    case 'vienna': return <StampVienna />;
+    case 'seoul': return <StampSeoul />;
+    case 'europe': return <StampEurope />;
+    case 'journal': return <StampJournal />;
+    case 'sydney': return <StampSydney />;
+  }
+}
+
 export function ConceptStamp({
   slug,
   variant,
   className = '',
   size = 'md',
+  shape = 'card',
   ...props
 }: {
   slug?: string;
   variant?: ConceptStampVariant;
   className?: string;
   size?: 'sm' | 'md' | 'lg';
+  shape?: ConceptStampShape;
 } & SVGProps<SVGSVGElement>) {
   const resolvedVariant = variant ?? getStampVariantForSlug(slug);
+  const motif = renderMotif(resolvedVariant);
+
+  if (shape === 'postage') {
+    return (
+      <div
+        className={`concept-stamp stamp-shape-postage stamp-${resolvedVariant} stamp-size-${size} ${className}`.trim()}
+        aria-hidden="true"
+      >
+        <svg viewBox="0 0 88 110" fill="none" {...props}>
+          {/* Pure matte perforated stamp paper silhouette */}
+          <path d={POSTAGE_STAMP_PATH} fill="var(--stamp-paper)" />
+
+          {/* Flat matte color-block center */}
+          <rect x="10.5" y="10.5" width="67" height="89" fill="var(--stamp-plate, var(--stamp-bg))" />
+
+          {/* Motif centered inside vertical stamp plate */}
+          <g transform="translate(44 55) scale(0.84) translate(-50 -50)">
+            {motif}
+          </g>
+        </svg>
+      </div>
+    );
+  }
 
   return (
     <div
@@ -94,19 +170,7 @@ export function ConceptStamp({
         />
 
         {/* Motif Rendering */}
-        {resolvedVariant === 'cognitive' && <StampCognitive />}
-        {resolvedVariant === 'inference' && <StampInference />}
-        {resolvedVariant === 'verification' && <StampVerification />}
-        {resolvedVariant === 'surprise' && <StampSurprise />}
-        {resolvedVariant === 'empirical' && <StampEmpirical />}
-        {resolvedVariant === 'lattice' && <StampLattice />}
-        {resolvedVariant === 'fuji' && <StampFuji />}
-        {resolvedVariant === 'okinawa' && <StampOkinawa />}
-        {resolvedVariant === 'vienna' && <StampVienna />}
-        {resolvedVariant === 'seoul' && <StampSeoul />}
-        {resolvedVariant === 'europe' && <StampEurope />}
-        {resolvedVariant === 'journal' && <StampJournal />}
-        {resolvedVariant === 'sydney' && <StampSydney />}
+        {motif}
       </svg>
     </div>
   );

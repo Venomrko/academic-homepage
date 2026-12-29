@@ -33,7 +33,7 @@ export default function PersonalEssaysPage() {
         description={post.data.description}
         metadata={<time dateTime={post.data.journeyDate ?? post.data.date} title={post.data.journeyDate ? 'Journey date' : 'Publication date'}>{formatDate(post.data.journeyDate ?? post.data.date)}</time>}
         footer={<span className="resource-card-reading-time">{post.data.readingTime} read</span>}
-        artwork={<ConceptStamp slug={post.slugs[0]} size="md" />}
+        artwork={<ConceptStamp slug={post.slugs[0]} size="md" shape="postage" />}
         artworkLayout="header"
         artworkClassName="concept-stamp-art"
       />)}

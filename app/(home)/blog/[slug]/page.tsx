@@ -57,7 +57,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <p className="article-description" lang={page.data.lang}>{page.data.description}</p>
         </div>
         <div className="article-heading-stamp" aria-hidden="true">
-          <ConceptStamp slug={slug} size="lg" />
+          <ConceptStamp slug={slug} size="lg" shape={isLife ? 'postage' : 'card'} />
         </div>
       </div>
       <div className="article-meta">
