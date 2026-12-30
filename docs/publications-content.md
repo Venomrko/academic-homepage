@@ -68,9 +68,11 @@ and is unaffected by this display formatting.
   scientific claims and numerical results are retained.
 - The Geometric Reasoner uses PMLR's ICML 2026 proceedings record for WEBSITE
   and BibTeX. LSPO links to the official NeurIPS 2026 poster page and uses its
-  arXiv record for BibTeX. Both retain their arXiv and PDF links.
-- Proceedings citations use the confirmed book title, authors, year, and
-  publisher page ranges and DOI where available.
+  OpenReview record for BibTeX until official proceedings metadata is published.
+  Both retain their arXiv and PDF links.
+- Proceedings citations use the confirmed book title, authors, year, publisher
+  page ranges, and URL (omitting redundant separate `doi` fields when `url` is
+  present).
   ICONIP remains grouped under its 2025 conference year; Crossref also records
   its first online publication in 2025.
 - Only IJCAI and SMC carry an Oral distinction. The demonstration Outstanding

@@ -15,7 +15,7 @@ export type Publication = {
 
 // Conference years, order, and Oral distinctions follow the shared CV.
 // Full author names, abstracts, and figures are checked against the paper originals.
-// LSPO links to its official NeurIPS poster page and retains its arXiv citation.
+// LSPO links to its official NeurIPS poster page and uses its OpenReview citation.
 export const publications: Publication[] = [
 	{
 		id: "lspo",
@@ -40,14 +40,13 @@ export const publications: Publication[] = [
 		},
 		abstract:
 			"Preference optimization ranks final answers and trajectory RL maximizes aggregate returns, yet neither credits the local change that turns a flawed reasoning state into a better one. We introduce Lifted State Policy Optimization (LSPO), which establishes this finite, cost-adjusted transition as the primary unit of learning. Each textual answer is augmented with a learned continuous coordinate, forming a lifted state that an energy function evaluates and orders. A shaped reward drives energy descent net of edit and step costs, and an internalization loss absorbs selected low-energy answers into the direct generator. On Qwen3.5-27B, the resulting single-pass policy reaches 71.8% aggregate accuracy across mathematics, science, code, and logic benchmarks, matching test-time reflection at 71.9% with 28% lower latency and 25.8% fewer tokens. The pattern holds across dense and mixture-of-experts backbones, and matched controls confirm that transition credit and the lifted coordinate each contribute, as does answer internalization. Our code is available at https://github.com/Venomrko/lspo.",
-		bibtex: `@misc{zhuang2026lspo,
-  title = {Lifted State Policy Optimization: Internalizing Self-Correction through Transition Geometry},
-  author = {Zhuang, Ren and Wang, Ben and Sun, Shuifa},
-  year = {2026},
-  eprint = {2610.20350},
-  archivePrefix = {arXiv},
-  note = {Accepted at NeurIPS 2026},
-  url = {https://arxiv.org/abs/2610.20350}
+		bibtex: `@inproceedings{
+zhuang2026lifted,
+title={Lifted State Policy Optimization: Internalizing Self-Correction through Transition Geometry},
+author={Ren Zhuang and Ben Wang and Shuifa Sun},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026},
+url={https://openreview.net/forum?id=YDIiUo61NU}
 }`,
 	},
 	{
@@ -113,7 +112,6 @@ export const publications: Publication[] = [
   booktitle = {Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence},
   year = {2026},
   pages = {4106--4114},
-  doi = {10.24963/ijcai.2026/457},
   url = {https://doi.org/10.24963/ijcai.2026/457}
 }`,
 	},
@@ -174,7 +172,6 @@ export const publications: Publication[] = [
   publisher = {Springer Nature Singapore},
   year = {2025},
   pages = {258--272},
-  doi = {10.1007/978-981-95-4088-4_18},
   url = {https://doi.org/10.1007/978-981-95-4088-4_18}
 }`,
 	},
@@ -206,7 +203,6 @@ export const publications: Publication[] = [
   publisher = {IEEE},
   year = {2025},
   pages = {4892--4899},
-  doi = {10.1109/SMC58881.2025.11343657},
   url = {https://doi.org/10.1109/SMC58881.2025.11343657}
 }`,
 	},
@@ -237,7 +233,6 @@ export const publications: Publication[] = [
   publisher = {IEEE},
   year = {2024},
   pages = {1--7},
-  doi = {10.1109/IJCNN60899.2024.10650937},
   url = {https://doi.org/10.1109/IJCNN60899.2024.10650937}
 }`,
 	},
